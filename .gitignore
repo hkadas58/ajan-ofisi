@@ -1,0 +1,14 @@
+__pycache__/
+*.tmp
+pilot_cikti.json
+durum.json
+taslak/
+kanit/
+.pytest_cache/
+komutlar.log
+kuyruk/
+graphify-out/
+.venv/
+*.pyc
+.env
+.env.*
